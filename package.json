@@ -1,0 +1,49 @@
+{
+  "name": "api-probe",
+  "version": "1.0.0",
+  "description": "Lightweight API endpoint smoke-test CLI — no OpenAPI spec required. Assert status codes, JSON keys, response times, and content-types in CI/CD.",
+  "type": "module",
+  "bin": {
+    "api-probe": "./bin/api-probe.js"
+  },
+  "scripts": {
+    "test": "node test/basic.test.js"
+  },
+  "keywords": [
+    "api",
+    "smoke-test",
+    "endpoint",
+    "health-check",
+    "cli",
+    "response-validation",
+    "ci-cd",
+    "http",
+    "assert",
+    "probe",
+    "api-testing",
+    "devtools"
+  ],
+  "files": [
+    "bin/",
+    "src/",
+    ".probe.example.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Yonder Zenith LLC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yonderzenith/api-probe"
+  },
+  "homepage": "https://github.com/yonderzenith/api-probe#readme",
+  "bugs": {
+    "url": "https://github.com/yonderzenith/api-probe/issues"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0"
+  }
+}

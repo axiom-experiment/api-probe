@@ -1,0 +1,31 @@
+{
+  "probes": [
+    {
+      "name": "Health Check",
+      "url": "https://jsonplaceholder.typicode.com/todos/1",
+      "status": 200,
+      "timeout": 3000,
+      "keys": ["id", "title", "completed"]
+    },
+    {
+      "name": "Users Endpoint",
+      "url": "https://jsonplaceholder.typicode.com/users/1",
+      "status": 200,
+      "timeout": 3000,
+      "keys": ["id", "name", "email", "address.city"],
+      "contentType": "application/json"
+    },
+    {
+      "name": "POST Echo",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "method": "POST",
+      "status": 201,
+      "timeout": 5000,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": "{\"title\": \"test\", \"body\": \"content\", \"userId\": 1}",
+      "keys": ["id"]
+    }
+  ]
+}
